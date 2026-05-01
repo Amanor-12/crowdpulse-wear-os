@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">CrowdPulse</string>
+    <string name="tile_label">CrowdPulse density</string>
+    <string name="tile_description">Quick glance crowd density score for your current area.</string>
+    <string name="notification_channel_name">Crowd alerts</string>
+    <string name="notification_channel_description">Alerts when a nearby area becomes unusually busy or quiet.</string>
+    <string name="notification_title">CrowdPulse update</string>
+    <string name="notification_busy_body">Your area just shifted to busy (%1$d/100).</string>
+    <string name="notification_quiet_body">Your area has eased back to quiet (%1$d/100).</string>
+</resources>
