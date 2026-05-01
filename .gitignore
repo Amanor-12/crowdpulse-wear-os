@@ -1,0 +1,21 @@
+# Android / Gradle
+.gradle/
+build/
+**/build/
+local.properties
+.cxx/
+.externalNativeBuild/
+captures/
+
+# Android Studio / IntelliJ
+.idea/
+.kotlin/
+*.iml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local submission artifacts
+CrowdPulse_Submission_*/
+CrowdPulse_Submission_*.zip
