@@ -8,6 +8,10 @@ CrowdPulse is a Wear OS capstone app that gives the user a quick sense of how bu
 
 The result is a live crowd density score, built for short watch interactions rather than phone-style flows.
 
+## Demo
+
+![CrowdPulse Wear OS demo](docs/screenshots/crowdpulse-demo.gif)
+
 ## Highlights
 
 - Wrist-first UI built with Jetpack Compose for Wear OS
