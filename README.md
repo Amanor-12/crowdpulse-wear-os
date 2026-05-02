@@ -8,6 +8,32 @@ CrowdPulse is a Wear OS capstone app that gives the user a quick sense of how bu
 
 The result is a live crowd density score, built for short watch interactions rather than phone-style flows.
 
+## Highlights
+
+- Wrist-first UI built with Jetpack Compose for Wear OS
+- Dynamic crowd density scoring with simulated nearby activity, time patterns, and manual check-ins
+- Glanceable Tile support for watch-face-adjacent access
+- Busy / quiet notifications driven by state changes
+- Local persistence with DataStore and lightweight background refresh scheduling
+
+## Tech Stack
+
+- Kotlin
+- Jetpack Compose for Wear OS
+- WorkManager
+- Android DataStore
+- Wear Tiles / ProtoLayout
+
+## Screenshots
+
+| Main screen | Signals + trend |
+| --- | --- |
+| ![Main CrowdPulse screen](docs/screenshots/01-main-screen.png) | ![Signal breakdown and trend](docs/screenshots/02-signal-breakdown.png) |
+
+| Alerts enabled | Notification |
+| --- | --- |
+| ![Alerts enabled state](docs/screenshots/03-alerts-on.png) | ![CrowdPulse notification](docs/screenshots/04-notification.png) |
+
 ## Capstone Fit
 
 - `Jetpack Compose for Wear OS`: custom wrist-first UI in [`app/src/main/java/com/regan/crowdpulse/ui/CrowdPulseRoute.kt`](app/src/main/java/com/regan/crowdpulse/ui/CrowdPulseRoute.kt)
